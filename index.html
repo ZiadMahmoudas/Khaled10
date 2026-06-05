@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diesel Pro Center | مركز صيانة طرمبات وبخاخات الديزل</title>
+  <meta name="description" content="Diesel Pro Center – Professional diesel pump and injector repair, testing, calibration, and maintenance services for vehicles, trucks, and heavy-duty equipment." />
+  <meta name="keywords" content="diesel pump repair, injector maintenance, common rail, diesel service, طرمبات ديزل, بخاخات ديزل, كومن ريل, صيانة" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Diesel Pro Center" />
+  <meta property="og:description" content="Expert diesel pump & injector maintenance with advanced diagnostic equipment." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dieselprocenter.com" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800;900&family=Manrope:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+   <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.23/dist/lenis.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-cog"></i></span>
+        <span class="logo-text">Diesel <span class="gold">Pro</span> Center</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" data-key="nav_home">الرئيسية</a>
+        <a href="#services" data-key="nav_services">الخدمات</a>
+        <a href="#brands" data-key="nav_brands">البراندات</a>
+        <a href="#about" data-key="nav_about">من نحن</a>
+        <a href="#contact" data-key="nav_contact">تواصل معنا</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-btn" id="langBtn" aria-label="Switch language">
+          <i class="fas fa-globe"></i>
+          <span id="langLabel">EN</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+    <div class="mobile-menu-header">
+      <span class="logo-text">Diesel <span class="gold">Pro</span> Center</span>
+      <button class="mobile-close" id="mobileClose" aria-label="Close menu"><i class="fas fa-times"></i></button>
+    </div>
+    <nav class="mobile-nav">
+      <a href="#home" data-key="nav_home">الرئيسية</a>
+      <a href="#services" data-key="nav_services">الخدمات</a>
+      <a href="#brands" data-key="nav_brands">البراندات</a>
+      <a href="#about" data-key="nav_about">من نحن</a>
+      <a href="#contact" data-key="nav_contact">تواصل معنا</a>
+    </nav>
+    <div class="mobile-lang">
+      <button class="lang-btn-mobile" id="mobileLangBtn">
+        <i class="fas fa-globe"></i>
+        <span id="mobileLangLabel">EN</span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1800&q=80" alt="Diesel engine workshop" class="hero-img" loading="eager" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-badge">
+          <i class="fas fa-certificate"></i>
+          <span data-key="hero_badge">مركز متخصص لصيانة أنظمة الديزل</span>
+        </div>
+
+        <h1 class="hero-title" data-key="hero_title">صيانة احترافية لطرمبات الديزل والبخاخات</h1>
+        <p class="hero-subtitle" data-key="hero_subtitle">نقدم خدمات فحص وصيانة وإصلاح ومعايرة طرمبات الديزل والبخاخات وأنظمة الكومن ريل باستخدام أجهزة تشخيص ومعايرة متقدمة.</p>
+
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary" data-key="hero_btn1">اطلب الخدمة</a>
+          <a href="#services" class="btn btn-outline" data-key="hero_btn2">عرض الخدمات</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-num">+10</span>
+            <span class="stat-label" data-key="stat1">سنوات خبرة</span>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-microscope stat-icon"></i>
+            <span class="stat-label" data-key="stat2">أجهزة فحص متقدمة</span>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-bolt stat-icon"></i>
+            <span class="stat-label" data-key="stat3">تشخيص سريع</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header animate-up">
+          <span class="section-tag" data-key="services_tag">ما نقدمه</span>
+          <h2 class="section-title" data-key="services_title">خدماتنا المتخصصة</h2>
+          <p class="section-desc" data-key="services_desc">نغطي جميع احتياجات أنظمة الوقود بمعايير تقنية عالمية عالية</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card animate-up">
+            <div class="service-icon-wrap"><i class="fas fa-wrench"></i></div>
+            <h3 data-key="s1_title">إصلاح طرمبات الديزل</h3>
+            <p data-key="s1_desc">فك وإصلاح وتركيب جميع أنواع طرمبات الديزل الميكانيكية والإلكترونية بدقة عالية.</p>
+            <div class="card-glow"></div>
+          </div>
+          <div class="service-card animate-up">
+            <div class="service-icon-wrap"><i class="fas fa-eye-dropper"></i></div>
+            <h3 data-key="s2_title">فحص بخاخات الديزل</h3>
+            <p data-key="s2_desc">فحص شامل للبخاخات باستخدام أحدث أجهزة الاختبار لضمان أداء مثالي.</p>
+            <div class="card-glow"></div>
+          </div>
+          <div class="service-card animate-up">
+            <div class="service-icon-wrap"><i class="fas fa-microchip"></i></div>
+            <h3 data-key="s3_title">تشخيص أنظمة الكومن ريل</h3>
+            <p data-key="s3_desc">تشخيص دقيق لأعطال نظام الكومن ريل بأجهزة تشخيص رقمية متطورة.</p>
+            <div class="card-glow"></div>
+          </div>
+          <div class="service-card animate-up">
+            <div class="service-icon-wrap"><i class="fas fa-sliders-h"></i></div>
+            <h3 data-key="s4_title">المعايرة والبرمجة</h3>
+            <p data-key="s4_desc">معايرة ضغط الحقن وبرمجة وحدات التحكم وفق مواصفات الشركة الصانعة.</p>
+            <div class="card-glow"></div>
+          </div>
+          <div class="service-card animate-up">
+            <div class="service-icon-wrap"><i class="fas fa-truck"></i></div>
+            <h3 data-key="s5_title">أنظمة وقود المحركات الثقيلة</h3>
+            <p data-key="s5_desc">صيانة شاملة لأنظمة وقود الشاحنات والمعدات الثقيلة والمعدات الزراعية.</p>
+            <div class="card-glow"></div>
+          </div>
+          <div class="service-card animate-up">
+            <div class="service-icon-wrap"><i class="fas fa-shield-alt"></i></div>
+            <h3 data-key="s6_title">الصيانة الوقائية</h3>
+            <p data-key="s6_desc">برامج صيانة دورية وقائية للحفاظ على كفاءة منظومة الوقود وإطالة عمرها.</p>
+            <div class="card-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image animate-up">
+            <div class="about-img-wrap">
+              <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=900&q=80" alt="Diesel workshop technician" loading="lazy" />
+              <div class="about-img-badge">
+                <span class="badge-num">+10</span>
+                <span class="badge-text" data-key="badge_years">سنوات من الخبرة</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-content animate-up">
+            <span class="section-tag" data-key="about_tag">من نحن</span>
+            <h2 class="section-title" data-key="about_title">لماذا تختار Diesel Pro Center؟</h2>
+            <p class="about-text" data-key="about_text">نجمع بين الخبرة الفنية، وأجهزة الفحص المتقدمة، ومعايير المعايرة الدقيقة لتقديم خدمات موثوقة لصيانة أنظمة وقود الديزل للسيارات والشاحنات والمعدات الثقيلة.</p>
+
+            <ul class="features-list">
+              <li><i class="fas fa-check-circle"></i><span data-key="f1">أجهزة تشخيص ومعايرة متقدمة</span></li>
+              <li><i class="fas fa-check-circle"></i><span data-key="f2">فنيون متخصصون</span></li>
+              <li><i class="fas fa-check-circle"></i><span data-key="f3">خدمة دقيقة وسريعة</span></li>
+              <li><i class="fas fa-check-circle"></i><span data-key="f4">قطع غيار بجودة عالية</span></li>
+              <li><i class="fas fa-check-circle"></i><span data-key="f5">تقارير واضحة وأسعار شفافة</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BRANDS MARQUEE ========== -->
+    <section class="brands section" id="brands">
+      <div class="container">
+        <div class="section-header animate-up">
+          <span class="section-tag" data-key="brands_tag">شركاء التميز</span>
+          <h2 class="section-title" data-key="brands_title">البراندات التي نخدمها</h2>
+        </div>
+      </div>
+
+      <!-- Row 1 — scrolls LEFT -->
+      <div class="marquee-wrapper">
+        <div class="marquee-fade marquee-fade-start"></div>
+        <div class="marquee-fade marquee-fade-end"></div>
+        <div class="marquee-track marquee-left" id="marqueeRow1">
+          <div class="marquee-inner">
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Bosch</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Delphi</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Denso</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Siemens</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Caterpillar</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Cummins</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Zexel</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Stanadyne</span></div>
+            <!-- duplicate for seamless loop -->
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Bosch</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Delphi</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Denso</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Siemens</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Caterpillar</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Cummins</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Zexel</span></div>
+            <div class="brand-pill"><i class="fas fa-circle-dot"></i><span>Stanadyne</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 2 — scrolls RIGHT -->
+      <div class="marquee-wrapper" style="margin-top:16px">
+        <div class="marquee-fade marquee-fade-start"></div>
+        <div class="marquee-fade marquee-fade-end"></div>
+        <div class="marquee-track marquee-right" id="marqueeRow2">
+          <div class="marquee-inner">
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Common Rail</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Lucas</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Yanmar</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Perkins</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Isuzu</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Mitsubishi</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>John Deere</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Volvo</span></div>
+            <!-- duplicate -->
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Common Rail</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Lucas</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Yanmar</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Perkins</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Isuzu</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Mitsubishi</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>John Deere</span></div>
+            <div class="brand-pill brand-pill-outline"><i class="fas fa-gear"></i><span>Volvo</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROCESS — SVG animated timeline ========== -->
+    <section class="process section" id="process">
+      <div class="container">
+        <div class="section-header animate-up">
+          <span class="section-tag" data-key="process_tag">منهجيتنا</span>
+          <h2 class="section-title" data-key="process_title">آلية العمل</h2>
+          <p class="section-desc" data-key="process_desc">أربع خطوات منظمة لضمان أعلى جودة خدمة</p>
+        </div>
+
+        <!-- SVG connector line — desktop only, drawn by JS -->
+        <div class="process-svg-wrap" aria-hidden="true">
+          <svg id="processSvg" viewBox="0 0 1100 6" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line id="processLineTrack" x1="0" y1="3" x2="1100" y2="3" stroke="rgba(255,255,255,0.07)" stroke-width="2"/>
+            <line id="processLineFill"  x1="0" y1="3" x2="0"    y2="3" stroke="url(#lineGrad)"         stroke-width="2" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="lineGrad" x1="0" y1="0" x2="1100" y2="0" gradientUnits="userSpaceOnUse">
+                <stop offset="0%"   stop-color="#F59E0B"/>
+                <stop offset="100%" stop-color="#FCD34D"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <div class="process-timeline" id="processTimeline">
+          <div class="process-step" data-step="0">
+            <div class="step-num">01</div>
+            <div class="step-icon-wrap">
+              <div class="step-icon"><i class="fas fa-clipboard-list"></i></div>
+              <div class="step-dot-ring"></div>
+            </div>
+            <h3 data-key="p1_title">الاستلام والفحص</h3>
+            <p data-key="p1_desc">استلام الوحدة وإجراء فحص أولي شامل لتحديد نطاق العمل المطلوب.</p>
+          </div>
+
+          <div class="process-step" data-step="1">
+            <div class="step-num">02</div>
+            <div class="step-icon-wrap">
+              <div class="step-icon"><i class="fas fa-search"></i></div>
+              <div class="step-dot-ring"></div>
+            </div>
+            <h3 data-key="p2_title">تشخيص العطل</h3>
+            <p data-key="p2_desc">تشخيص دقيق باستخدام أحدث أجهزة القياس الرقمية وتحليل النتائج.</p>
+          </div>
+
+          <div class="process-step" data-step="2">
+            <div class="step-num">03</div>
+            <div class="step-icon-wrap">
+              <div class="step-icon"><i class="fas fa-tools"></i></div>
+              <div class="step-dot-ring"></div>
+            </div>
+            <h3 data-key="p3_title">الإصلاح والمعايرة</h3>
+            <p data-key="p3_desc">إصلاح كامل واستبدال القطع التالفة ومعايرة دقيقة وفق المواصفات.</p>
+          </div>
+
+          <div class="process-step" data-step="3">
+            <div class="step-num">04</div>
+            <div class="step-icon-wrap">
+              <div class="step-icon"><i class="fas fa-check-double"></i></div>
+              <div class="step-dot-ring"></div>
+            </div>
+            <h3 data-key="p4_title">الاختبار النهائي والتسليم</h3>
+            <p data-key="p4_desc">اختبار نهائي شامل والتأكد من الأداء المثالي قبل التسليم مع تقرير فني.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta-section section">
+      <div class="cta-bg">
+        <img src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=1800&q=80" alt="Heavy duty engine" loading="lazy" />
+        <div class="cta-overlay"></div>
+      </div>
+      <div class="container cta-content animate-up">
+        <div class="cta-icon"><i class="fas fa-cogs"></i></div>
+        <h2 data-key="cta_title">هل تحتاج إلى صيانة احترافية لطرمبات الديزل أو البخاخات؟</h2>
+        <p data-key="cta_sub">تواصل معنا الآن لطلب الفحص والصيانة.</p>
+        <div class="cta-buttons">
+          <a href="tel:+xxx" class="btn btn-primary" data-key="cta_call"><i class="fas fa-phone"></i> اتصل الآن</a>
+          <a href="https://wa.me/xxx" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> <span data-key="cta_wa">واتساب</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header animate-up">
+          <span class="section-tag" data-key="contact_tag">نحن هنا</span>
+          <h2 class="section-title" data-key="contact_title">تواصل معنا</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info animate-up">
+            <div class="contact-card">
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                <div>
+                  <span class="contact-label" data-key="c_phone_label">الهاتف</span>
+                  <a href="tel:+xxx" class="contact-value" dir="ltr">+xxx</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon whatsapp"><i class="fab fa-whatsapp"></i></div>
+                <div>
+                  <span class="contact-label">WhatsApp</span>
+                  <a href="https://wa.me/xxx" target="_blank" rel="noopener" class="contact-value" dir="ltr">+xxx</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon email"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <span class="contact-label" data-key="c_email_label">البريد الإلكتروني</span>
+                  <a href="mailto:example@sa.com" class="contact-value" dir="ltr">example@sa.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon location"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <span class="contact-label" data-key="c_loc_label">الموقع</span>
+                  <span class="contact-value" data-key="c_loc">الرياض، المملكة العربية السعودية</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon hours"><i class="fas fa-clock"></i></div>
+                <div>
+                  <span class="contact-label" data-key="c_hours_label">مواعيد العمل</span>
+                  <span class="contact-value" data-key="c_hours">السبت – الخميس، 8:00 صباحًا – 8:00 مساءً</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-map animate-up">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3624.6746038165696!2d46.67529!3d24.68773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f03890d489399%3A0xba974d1c98e79fd5!2sRiyadh%20Saudi%20Arabia!5e0!3m2!1sen!2s!4v1690000000000!5m2!1sen!2s"
+              allowfullscreen=""
+              loading="lazy"
+              title="Diesel Pro Center Location"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <i class="fas fa-cog"></i>
+            <span>Diesel <span class="gold">Pro</span> Center</span>
+          </div>
+          <p class="footer-desc" data-key="footer_desc">مركزك المتخصص لصيانة وإصلاح طرمبات الديزل والبخاخات وأنظمة الكومن ريل بأعلى معايير الجودة.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://wa.me/xxx" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-key="footer_quick">روابط سريعة</h4>
+          <ul>
+            <li><a href="#home" data-key="nav_home">الرئيسية</a></li>
+            <li><a href="#services" data-key="nav_services">الخدمات</a></li>
+            <li><a href="#brands" data-key="nav_brands">البراندات</a></li>
+            <li><a href="#about" data-key="nav_about">من نحن</a></li>
+            <li><a href="#contact" data-key="nav_contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-key="footer_services">خدماتنا</h4>
+          <ul>
+            <li><a href="#services" data-key="s1_title">إصلاح طرمبات الديزل</a></li>
+            <li><a href="#services" data-key="s2_title">فحص بخاخات الديزل</a></li>
+            <li><a href="#services" data-key="s3_title">تشخيص الكومن ريل</a></li>
+            <li><a href="#services" data-key="s4_title">المعايرة والبرمجة</a></li>
+            <li><a href="#services" data-key="s6_title">الصيانة الوقائية</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-key="footer_contact">تواصل معنا</h4>
+          <ul class="footer-contact-list">
+            <li><i class="fas fa-phone"></i><a href="tel:+xxx" dir="ltr">+xxx</a></li>
+            <li><i class="fas fa-envelope"></i><a href="mailto:example@sa.com" dir="ltr">example@sa.com</a></li>
+            <li><i class="fas fa-map-marker-alt"></i><span data-key="c_loc">الرياض، المملكة العربية السعودية</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p data-key="footer_copy">© 2025 Diesel Pro Center. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lenis smooth scroll -->
+<script src="https://unpkg.com/lenis@1.3.23/dist/lenis.min.js"></script> 
+  <script src="script.js"></script>
+  <script>
+
+(function() {
+    'use strict';
+    document.addEventListener('contextmenu', function(e) {
+        e.preventDefault();
+    });
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'F12' || e.keyCode === 123) {
+            e.preventDefault();
+            return false;
+        }
+
+        if (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'J' || e.key === 'C')) {
+            e.preventDefault();
+            return false;
+        }
+
+   if (e.ctrlKey && (e.key === 'u' || e.keyCode === 85)) {
+        e.preventDefault();
+        return false;
+    }
+    });
+
+    const devToolsCheck = function() {
+        if (window.console && window.console.time) {
+                (function() {
+                    (function() {
+                        debugger;
+                    }).apply(this, ['alwaysOn']);
+                })();
+         
+        }
+    };
+    
+
+    setInterval(devToolsCheck, 1000);
+
+
+    document.addEventListener('copy', function(e) {
+        e.preventDefault();
+    });
+
+})();
+</script>
+</body>
+</html>
